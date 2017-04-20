@@ -1,0 +1,5 @@
+- [ ] replace `width`+`height` manipulation with `transform: scale`
+- [ ] do not repeat same calculations multiple times - cache them
+- [ ] throttle onscroll callbacks (`requestAnimationFrame`)
+- [ ] put elements that are currently animated on separate layers (on the other hand - make sure not to have everything in the same time on separate layers as too many layers degrade performance)
+- [ ] do not update the elements that don't need update (not everything is animated at the same time)
